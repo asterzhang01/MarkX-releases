@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/icon.png" width="96" height="96" alt="MarkX" />
+  <img src="./assets/mark.svg" width="96" height="96" alt="MarkX" />
   <h1>MarkX</h1>
   <p><strong>把笔记、录音、照片和文件，沉淀成可搜索、可追溯、且永远属于你的知识。</strong></p>
   <p>本地优先 · 文件即真相 · 数据主权</p>

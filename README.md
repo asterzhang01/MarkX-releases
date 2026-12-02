@@ -126,7 +126,7 @@ certutil -hashfile MarkX-Windows-x64.exe SHA256
 
 **会自动更新吗？**
 
-Windows 版支持应用内检查更新。macOS 版当前未签名，更新时只提示新版本并跳转下载页；接入 Apple 公证后会启用自动更新。
+v0.3.0 起，Windows 版支持应用内检查更新。macOS 版当前未签名，暂不支持自动更新，请手动下载新版本。v0.2.0 需要手动下载。
 
 **为什么不直接上架 Mac App Store？**
 
